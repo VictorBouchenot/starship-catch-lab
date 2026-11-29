@@ -1,0 +1,143 @@
+{
+  "scope": "Illustrative 52 x 9 m envelope. Ogive and unequal swept flaps checked qualitatively against primary SpaceX exterior images; not a dimensional reconstruction or aerodynamic mesh. Body datum remains the model centre.",
+  "profile_z_radius_m": [
+    [
+      -26,
+      4.5
+    ],
+    [
+      14,
+      4.5
+    ],
+    [
+      16,
+      4.3900799336717355
+    ],
+    [
+      18,
+      4.056248903123869
+    ],
+    [
+      20,
+      3.4855011531431828
+    ],
+    [
+      22,
+      2.6531247023242486
+    ],
+    [
+      24,
+      1.516384640772026
+    ],
+    [
+      25,
+      0.8123658792106987
+    ],
+    [
+      26,
+      0.0
+    ]
+  ],
+  "flaps": [
+    {
+      "kind": "aft",
+      "vertices": [
+        [
+          -4.35,
+          0,
+          -24
+        ],
+        [
+          -7.5,
+          0,
+          -23
+        ],
+        [
+          -8,
+          0,
+          -15
+        ],
+        [
+          -4.35,
+          0,
+          -11
+        ]
+      ]
+    },
+    {
+      "kind": "forward",
+      "vertices": [
+        [
+          -4.35,
+          0,
+          14
+        ],
+        [
+          -6.7,
+          0,
+          15
+        ],
+        [
+          -6.3,
+          0,
+          18.5
+        ],
+        [
+          -3.1,
+          0,
+          21.5
+        ]
+      ]
+    },
+    {
+      "kind": "aft",
+      "vertices": [
+        [
+          4.35,
+          0,
+          -24
+        ],
+        [
+          7.5,
+          0,
+          -23
+        ],
+        [
+          8,
+          0,
+          -15
+        ],
+        [
+          4.35,
+          0,
+          -11
+        ]
+      ]
+    },
+    {
+      "kind": "forward",
+      "vertices": [
+        [
+          4.35,
+          0,
+          14
+        ],
+        [
+          6.7,
+          0,
+          15
+        ],
+        [
+          6.3,
+          0,
+          18.5
+        ],
+        [
+          3.1,
+          0,
+          21.5
+        ]
+      ]
+    }
+  ]
+}
